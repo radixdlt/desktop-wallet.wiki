@@ -1,4 +1,4 @@
 Welcome to the desktop-wallet wiki!
 
 
-* [Localhost server API documentation](localhost-api-docs)
+* [Localhost server API documentation](Localhost-server-API-documentation)
